@@ -1,1 +1,1 @@
-Welcome to the go2erlang wiki!
+См. оглавление справа --->
